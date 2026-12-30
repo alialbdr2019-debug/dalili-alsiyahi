@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#0f766e" />
+  <title>دليلي السياحي</title>
+  <link rel="stylesheet" href="lib/leaflet.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <button class="icon-btn" id="btnBack" style="display:none" aria-label="رجوع">↩</button>
+    <div class="brand-wrap" id="brandTap">
+      <img src="lib/app_logo.png" alt="دليلي السياحي" class="brand-logo" />
+      <div class="topbar-title-box">
+        <h1 class="topbar-title" id="topTitle">دليلي السياحي</h1>
+        <div class="topbar-sub" id="topSub">العراق، الشرق الأوسط وكل قارات العالم</div>
+      </div>
+    </div>
+    <button class="icon-btn" id="btnTheme" title="الوضع الليلي" aria-label="تبديل المظهر">🌙</button>
+    <button class="icon-btn" id="btnSettings" title="الإعدادات والنسخ الاحتياطي" aria-label="الإعدادات">⚙️</button>
+  </header>
+
+  <main class="container" id="appMain"></main>
+
+  <div id="modalRoot"></div>
+  <div id="toastRoot"></div>
+
+  <nav class="bottom-nav" id="bottomNav">
+    <button class="nav-item active" data-nav="home"><span class="ni-ic">🏠</span><span>الرئيسية</span></button>
+    <button class="nav-item" data-nav="map"><span class="ni-ic">🗺️</span><span>الخريطة</span></button>
+    <button class="nav-item add-fab" data-nav="add"><span class="ni-ic">＋</span><span>إضافة مكان</span></button>
+    <button class="nav-item" data-nav="emergency"><span class="ni-ic">🚨</span><span>الطوارئ</span></button>
+    <button class="nav-item" data-nav="favorites"><span class="ni-ic">❤️</span><span>المفضلة</span></button>
+  </nav>
+
+  <script src="data/data_iraq.js"></script>
+  <script src="data/data_middle_east.js"></script>
+  <script src="data/data_asia.js"></script>
+  <script src="data/data_world.js"></script>
+  <script src="lib/leaflet.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
